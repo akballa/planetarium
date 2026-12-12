@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets | Buffalo State Planetarium</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Whitworth Ferguson Planetarium</a>
+    <p>BUFFALO STATE UNIVERSITY</p>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shows.html">Shows</a>
+      <a href="events.html">Special Events</a>
+      <a href="visit.html">Plan Your Visit</a>
+      <a href="tickets.html" aria-current="page">Tickets</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section><p class="eyebrow">Class project demonstration</p><h1>Reserve your adventure</h1><p>This sample checkout demonstrates selecting a show, ticket type and quantity. All prices and session times below are examples, not actual prices or availability. No payment or personal information is collected.</p><p><a class="button" href="https://wfplanetarium.eventbrite.com/">Buy real tickets on Eventbrite</a></p></section>
+    <section><h2>Sample ticket checkout</h2>
+      <form id="ticket-form">
+        <label for="show">Show</label><select id="show" required><option value="Night Sky Tour">Night Sky Tour</option><option value="Immersive Space Film">Immersive Space Film</option><option value="Laser Music Show">Laser Music Show</option></select>
+        <label for="session">Sample session</label><select id="session"><option>Friday, 6:00 PM</option><option>Saturday, 5:00 PM</option><option>Saturday, 7:00 PM</option></select>
+        <label for="type">Sample ticket type</label><select id="type"><option value="12">General admission - $12</option><option value="8">Student - $8</option><option value="8">Senior - $8</option></select>
+        <label for="quantity">Number of tickets</label><input id="quantity" type="number" min="1" max="8" value="1" required>
+        <p>Estimated total: <strong id="total">$12.00</strong></p>
+        <button type="submit">Confirm demo purchase</button>
+        <p id="confirmation" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <script src="tickets.js"></script>
+  </main>
+  <footer>
+    <p>1300 Elmwood Avenue, Buffalo, NY 14222 | <a href="mailto:planetarium@buffalostate.edu">Contact the planetarium</a></p>
+    <p>CIS 375 student design by Alhassane Kebe • Unofficial class project • <a href="https://planetarium.buffalostate.edu/">Official website</a></p>
+  </footer>
+</body>
+</html>
